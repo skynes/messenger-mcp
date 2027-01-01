@@ -1,0 +1,5 @@
+# Agent map: server.js, bridges.js; npm test; HTTP clients only.
+node_modules/
+.env*
+*.log
+coverage/
